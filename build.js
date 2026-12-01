@@ -39,15 +39,31 @@ function lines() {
     { type: 'blank' },
     { type: 'out', runs: [['{', 'faint']] },
     json('name', '"Cyber Naskar"'),
-    json('works_as', '"Senior Software Engineer at Anatta, as a consultant"'),
-    json('builds', '["backends", "APIs", "LLM features", "AI agents"]'),
-    json('speaks', '["python", "django", "fastapi", "graphql", "postgres"]'),
-    json('ai', '["llm integration", "agentic workflows", "rag"]'),
-    json('ai_stack', '["langchain", "pydantic-ai", "pgvector", "pinecone"]'),
-    json('models', '["openai", "anthropic", "gemini"]'),
-    json('based_in', '"Pune, India"'),
+    json('role', '"Senior Backend Engineer, agentic AI"'),
+    json('now', '"performance + security for luxury Shopify brands"'),
+    ...list('shipped', [
+      '"AI support bot for 50+ businesses, 20% escalation"',
+      '"AI shopping assistant with Shopify checkout"',
+      '"knowledge pipeline that strips sensitive data"'
+    ]),
+    ...list('cut', [
+      '"60% of daily DB transactions (XL to L tier)"',
+      '"$1,500+ a month in infrastructure"',
+      '"support work on low-value tickets by 60%"',
+      '"API response times by up to 40%"'
+    ]),
+    json('led', '"4 engineers, 5+ enterprise clients"'),
+    json('based_in', '"Pune, India, overlapping US Pacific"'),
     json('open_to', '"interesting problems"', true),
     { type: 'out', runs: [['}', 'faint']] }
+  ];
+}
+// A key whose array value spans several lines
+function list(key, items, last) {
+  return [
+    { type: 'out', runs: [['  "', 'faint'], [key, 'ink'], ['": [', 'faint']] },
+    ...items.map((v, i) => ({ type: 'out', runs: [['    ', 'faint'], [v, 'mid'], [i < items.length - 1 ? ',' : '', 'faint']] })),
+    { type: 'out', runs: [['  ]' + (last ? '' : ','), 'faint']] }
   ];
 }
 function json(key, value, last) {
