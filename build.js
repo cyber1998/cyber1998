@@ -41,7 +41,7 @@ function lines() {
     json('name', '"Cyber Naskar"'),
     json('role', '"Agentic AI engineer, 8+ years backend"'),
     ...list('shipped', [
-      '"AI support agent running for 50+ businesses"',
+      '"AI support agent running for 200+ businesses"',
       '"commerce agent: shopper intent to Shopify order"',
       '"PII-safe knowledge ingestion: docs, calls, email"'
     ]),
