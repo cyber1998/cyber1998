@@ -40,8 +40,11 @@ function lines() {
     { type: 'out', runs: [['{', 'faint']] },
     json('name', '"Cyber Naskar"'),
     json('works_as', '"Senior Software Engineer at Anatta, as a consultant"'),
-    json('builds', '["backends", "APIs", "LLM features"]'),
+    json('builds', '["backends", "APIs", "LLM features", "AI agents"]'),
     json('speaks', '["python", "django", "fastapi", "graphql", "postgres"]'),
+    json('ai', '["llm integration", "agentic workflows", "rag"]'),
+    json('ai_stack', '["langchain", "pydantic-ai", "pgvector", "pinecone"]'),
+    json('models', '["openai", "anthropic", "gemini"]'),
     json('based_in', '"Pune, India"'),
     json('open_to', '"interesting problems"', true),
     { type: 'out', runs: [['}', 'faint']] }
