@@ -39,20 +39,22 @@ function lines() {
     { type: 'blank' },
     { type: 'out', runs: [['{', 'faint']] },
     json('name', '"Cyber Naskar"'),
-    json('role', '"Senior Backend Engineer, agentic AI"'),
-    json('now', '"performance + security for luxury Shopify brands"'),
+    json('role', '"Agentic AI engineer, 8+ years backend"'),
     ...list('shipped', [
-      '"AI support bot for 50+ businesses, 20% escalation"',
-      '"AI shopping assistant with Shopify checkout"',
+      '"RAG support bot serving 50+ businesses"',
+      '"AI shopping assistant with in-chat checkout"',
       '"knowledge pipeline that strips sensitive data"'
     ]),
-    ...list('cut', [
-      '"60% of daily DB transactions (XL to L tier)"',
-      '"$1,500+ a month in infrastructure"',
-      '"support work on low-value tickets by 60%"',
-      '"API response times by up to 40%"'
+    ...list('results', [
+      '"20% of conversations escalated to a human"',
+      '"60% less support work on low-value tickets"',
+      '"60% fewer daily DB transactions, $1.5k+/mo saved"'
     ]),
-    json('led', '"4 engineers, 5+ enterprise clients"'),
+    ...list('open_source', [
+      '"draincheck: red-teams AI agents that hold money"',
+      '"freya: real-time voice agent with RAG"'
+    ]),
+    json('led', '"2 AI products, 4 engineers, 5+ clients"'),
     json('based_in', '"Pune, India, overlapping US Pacific"'),
     json('open_to', '"interesting problems"', true),
     { type: 'out', runs: [['}', 'faint']] }
