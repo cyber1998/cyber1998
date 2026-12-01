@@ -41,9 +41,9 @@ function lines() {
     json('name', '"Cyber Naskar"'),
     json('role', '"Agentic AI engineer, 8+ years backend"'),
     ...list('shipped', [
-      '"RAG support bot serving 50+ businesses"',
-      '"AI shopping assistant with in-chat checkout"',
-      '"knowledge pipeline that strips sensitive data"'
+      '"AI support agent running for 50+ businesses"',
+      '"commerce agent: shopper intent to Shopify order"',
+      '"PII-safe knowledge ingestion: docs, calls, email"'
     ]),
     ...list('results', [
       '"20% of conversations escalated to a human"',
@@ -52,7 +52,7 @@ function lines() {
     ]),
     ...list('open_source', [
       '"draincheck: red-teams AI agents that hold money"',
-      '"freya: real-time voice agent with RAG"'
+      '"freya: live meeting voice agent, human-approved"'
     ]),
     json('led', '"2 AI products, 4 engineers, 5+ clients"'),
     json('based_in', '"Pune, India, overlapping US Pacific"'),
