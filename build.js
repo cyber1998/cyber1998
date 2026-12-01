@@ -55,7 +55,7 @@ function lines() {
       '"freya: live meeting voice agent, human-approved"'
     ]),
     json('led', '"2 AI products, 4 engineers, 5+ clients"'),
-    json('based_in', '"Pune, India, overlapping US Pacific"'),
+    json('based_in', '"Pune, India, overlapping US Eastern"'),
     json('open_to', '"interesting problems"', true),
     { type: 'out', runs: [['}', 'faint']] }
   ];
