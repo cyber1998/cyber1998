@@ -50,10 +50,7 @@ function lines() {
       '"60% less support work on low-value tickets"',
       '"60% fewer daily DB transactions, $1.5k+/mo saved"'
     ]),
-    ...list('open_source', [
-      '"draincheck: red-teams AI agents that hold money"',
-      '"freya: live meeting voice agent, human-approved"'
-    ]),
+    json('open_source', '"draincheck: red-teams AI agents that hold money"'),
     json('led', '"2 AI products, 4 engineers, 5+ clients"'),
     json('based_in', '"Pune, India, overlapping US Eastern"'),
     json('open_to', '"interesting problems"', true),
